@@ -122,8 +122,9 @@ main { width: 100%; margin: 0 auto; padding: 48px 0 0; }
 .roster-drawer .inline-form { display: grid; grid-template-columns: 1fr auto; border: 1px solid var(--line); padding: 15px; }
 .roster-drawer .inline-form .ghost { grid-column: 1 / -1; }
 .roster-drawer .rename-form { margin-top: 0; }
-.import-form { display: grid; grid-template-columns: .42fr .3fr 1fr auto; align-items: end; gap: 14px; margin-top: 18px; padding: 18px; border: 1px solid var(--line); background: rgba(40, 41, 39, .72); }
+.import-form { display: grid; grid-template-columns: 1fr; align-items: end; gap: 14px; margin-top: 18px; padding: 18px; border: 1px solid var(--line); background: rgba(40, 41, 39, .72); }
 .import-form > div { align-self: center; min-width: 0; }
+.import-form__char { display: flex; flex-direction: row; gap: 10px; }
 .import-form .eyebrow { margin-bottom: 4px; color: var(--muted); font-size: 14px; }
 .import-form strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 22px; }
 .import-form label { color: var(--muted); font: 500 15px 'DM Mono', monospace; text-transform: uppercase; }

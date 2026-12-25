@@ -209,9 +209,11 @@
             <p class="eyebrow">IMPORTAR DA API</p>
             <strong>Buscar roster por personagem</strong>
           </div>
-          <label>Região<select bind:value={importDraft.region} disabled={importLoading}><option value="NA">NA</option><option value="EU">EU</option></select></label>
-          <label>Personagem<input bind:value={importDraft.characterName} placeholder="Nome do personagem" disabled={importLoading}></label>
-          <button class="primary" disabled={importLoading}>{importLoading ? 'Importando...' : 'Importar'}</button>
+          <div class="import-form__char">
+            <label>Região<select bind:value={importDraft.region} disabled={importLoading}><option value="NA">NA</option><option value="EU">EU</option></select></label>
+            <label>Personagem<input bind:value={importDraft.characterName} placeholder="Nome do personagem" disabled={importLoading}></label>
+          </div>
+            <button class="primary" disabled={importLoading}>{importLoading ? 'Importando...' : 'Importar'}</button>
           {#if importMessage}<p class="import-status">{importMessage}</p>{/if}
           {#if importError}<p class="import-status error">{importError}</p>{/if}
         </form>
